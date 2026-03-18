@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuyBuddy – Smart Shopping Partner | Home</title>
+    <meta name="description" content="Welcome to BuyBuddy, your smart shopping partner. Explore premium electronics, fashion, and home essentials.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/4f3f4212e0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav id="main-nav">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/logo.png" alt="BuyBuddy Logo">
+                    </a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <i class="fas fa-search"></i>
+                    <a href="login.html" id="user-icon-link"><i class="fas fa-user"></i></a>
+                    <div class="cart-icon">
+                        <a href="cart.html"><i class="fas fa-shopping-cart"></i></a>
+                        <span id="cart-count">0</span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Smart Shopping, Better Living</h1>
+                <p>Discover the latest trends in electronics, fashion, and more.</p>
+                <div class="hero-btns">
+                    <a href="shop.html" class="btn">Shop Now</a>
+                    <a href="about.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Shop by Category</h2>
+                <p>Find what you need in our curated collections</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" onclick="window.location.href='shop.html'">
+                    <img src="https://images.unsplash.com/photo-1491933382434-500287f9b54b?auto=format&fit=crop&w=400&q=80" alt="Electronics">
+                    <div class="overlay">
+                        <h3>Electronics</h3>
+                    </div>
+                </div>
+                <div class="category-card" onclick="window.location.href='shop.html'">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b830c6050?auto=format&fit=crop&w=400&q=80" alt="Fashion">
+                    <div class="overlay">
+                        <h3>Fashion</h3>
+                    </div>
+                </div>
+                <div class="category-card" onclick="window.location.href='shop.html'">
+                    <img src="https://images.unsplash.com/photo-1513507766391-aa3a731efc26?auto=format&fit=crop&w=400&q=80" alt="Home Essentials">
+                    <div class="overlay">
+                        <h3>Home Essentials</h3>
+                    </div>
+                </div>
+                <div class="category-card" onclick="window.location.href='shop.html'">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" alt="Accessories">
+                    <div class="overlay">
+                        <h3>Accessories</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p>Handpicked favorites just for you</p>
+            </div>
+            <div class="product-grid">
+                <!-- Products will be loaded via JS -->
+            </div>
+            <div style="text-align: center;">
+                <a href="shop.html" class="btn">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>BuyBuddy</h3>
+                    <p>Your one-stop destination for smart shopping. Quality products at unbeatable prices.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> +1 (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> contact@buybuddy.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Shopping St, Retail City</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BuyBuddy – Smart Shopping Partner. Developed by [Student Name] for Academic Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
